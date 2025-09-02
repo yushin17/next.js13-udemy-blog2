@@ -1,0 +1,34 @@
+{
+  "posts": [
+    {
+      "id": "next.js-13-udemy",
+      "title": "Next.js13をudemyで学ぶ",
+      "content": "shincodeさんの教材でNext.js13を学んでいます。",
+      "createdAt": "2025/8/1"
+    },
+    {
+      "id": "json-server",
+      "title": "json server",
+      "content": "In the journey of life, we often encounter crossroads where the path ahead is unclear and the weight of our decisions feels overwhelming. It is in these moments that our true character is forged—not by the ease of our circumstances, but by the courage we summon to move forward despite uncertainty. Success is not merely the accumulation of accolades or material wealth, but the quiet persistence to rise after each setback, the humility to learn from failure, and the generosity to help others along the way. The greatest leaders are those who listen as much as they speak, who understand that wisdom lies not in knowing all the answers, but in asking the right questions and embracing the unknown. Progress is built on the willingness to challenge the status quo, to innovate even when others doubt, and to remain steadfast when the world demands compromise. Every day presents a new opportunity to shape our destiny: to choose hope over fear, action over hesitation, kindness over indifference. Remember that your words have power—to heal, to inspire, to unite—and your actions ripple far beyond what you can see. The legacy you leave is not measured by the monuments you build, but by the lives you touch and the values you uphold. Pursue your passions relentlessly, but never lose sight of the importance of empathy, integrity, and resilience. In the end, it is not the length of your journey that matters, but the depth of your impact. Let each step be guided by purpose, each challenge met with courage, and each success shared with gratitude. For in the tapestry of existence, it is the threads of compassion, perseverance, and vision that create a life truly worth living.",
+      "createdAt": "2025/8/2"
+    },
+    {
+      "id": "revalidate",
+      "title": "データの再検証",
+      "content": "Web開発の分野では、特にNext.jsなどのフレームワークで「revalidate」はキャッシュの更新や再生成のタイミングを制御するために使われます。",
+      "createdAt": "2025/8/2"
+    },
+    {
+      "id": "test",
+      "title": "test title ",
+      "content": "test content",
+      "createdAt": "2025-08-21T12:46:49.406Z"
+    },
+    {
+      "id": "ooo",
+      "title": "ppp",
+      "content": "qqq",
+      "createdAt": "2025-08-21T12:54:17.133Z"
+    }
+  ]
+}
